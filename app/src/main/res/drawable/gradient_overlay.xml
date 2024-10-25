@@ -1,0 +1,11 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape>
+            <gradient
+                android:startColor="@android:color/transparent"
+                android:endColor="#ffff"
+            android:angle="30" />
+            <corners android:radius="50dp" />
+        </shape>
+    </item>
+</layer-list>
