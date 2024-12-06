@@ -80,6 +80,7 @@
                 android:textStyle="bold" />
 
             <EditText
+                android:id="@+id/signup_name"
                 android:layout_width="match_parent"
                 android:layout_height="50dp"
                 android:layout_marginTop="12dp"
@@ -104,6 +105,7 @@
                 android:textStyle="bold" />
 
             <EditText
+                android:id="@+id/signup_email"
                 android:layout_width="match_parent"
                 android:layout_height="50dp"
                 android:layout_marginTop="12dp"
@@ -128,6 +130,7 @@
                 android:textStyle="bold" />
 
             <EditText
+                android:id="@+id/signup_password"
                 android:layout_width="match_parent"
                 android:layout_height="50dp"
                 android:layout_marginTop="12dp"
@@ -152,6 +155,7 @@
                 android:textStyle="bold" />
 
             <EditText
+                android:id="@+id/signup_repassword"
                 android:layout_width="match_parent"
                 android:layout_height="50dp"
                 android:layout_marginTop="12dp"
