@@ -1,20 +1,18 @@
 package com.example.foodapp.service
 
 import com.example.foodapp.model.request.LoginRequest
-import com.example.foodapp.model.request.SignupRequest
-import com.example.foodapp.model.response.LoginResponse
-import com.example.foodapp.model.response.SignupResponse
+import com.example.foodapp.model.request.RegisterRequest
+import com.example.foodapp.model.response.UserResponse
 import retrofit2.Call
-import retrofit2.Response
 import retrofit2.http.Body
 import retrofit2.http.POST
 
 interface ApiService {
 
-    @POST("/api/auth/login")
-    fun login(@Body loginRequest: LoginRequest): Call<LoginResponse>
+    @POST("/login/auth")
+    fun login(@Body loginRequest: LoginRequest): Call<UserResponse>
 
-    @POST("/api/auth/signup")
-    fun signup(@Body signupRequest: SignupRequest): Call<SignupResponse>
+    @POST("/login/save")
+    fun signup(@Body registerRequest: RegisterRequest): Call<UserResponse>
 
 }
