@@ -2,7 +2,10 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+    <color name="lightGray">#efeeee</color>
     <color name="orange">#e3722c</color>
+    <color name="mainOrange">#e47c3b</color>
+    <color name="dollarYellow">#c9aa05</color>
     <color name="light_orange">#F5A676</color>
 
     <color name="login">#12192c</color>

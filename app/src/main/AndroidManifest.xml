@@ -34,7 +34,8 @@
         <activity android:name=".Page4Activity" />
         <activity android:name=".LoginActivity" />
         <activity android:name=".SignUpActivity" />
-        <activity android:name=".HomeActivity" />
+        <activity android:name=".StartedActivity" />
+        <activity android:name=".DashboardActivity" />
     </application>
 
 </manifest>

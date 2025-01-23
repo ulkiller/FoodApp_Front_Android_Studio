@@ -13,20 +13,14 @@ import com.example.foodapp.model.request.LoginRequest
 import com.example.foodapp.model.response.UserResponse
 import com.example.foodapp.retrofit.RetrofitService
 import com.example.foodapp.service.ApiService
-import kotlinx.coroutines.CoroutineScope
-import kotlinx.coroutines.Dispatchers
-import kotlinx.coroutines.launch
-import kotlinx.coroutines.withContext
 import retrofit2.Call
 import retrofit2.Callback
 import retrofit2.Response
-import retrofit2.create
 
 class LoginActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.login)
-
 
         val signUpText = findViewById<TextView>(R.id.signup_text)
         signUpText.setOnClickListener {
@@ -41,7 +35,6 @@ class LoginActivity : AppCompatActivity() {
 
         val retrofitService = RetrofitService()
         val authApi = retrofitService.getRetrofit().create(ApiService::class.java)
-
 
         button.setOnClickListener {
             val username = inputEmail.text.toString().trim()
@@ -60,14 +53,14 @@ class LoginActivity : AppCompatActivity() {
                     if (response.isSuccessful && response.body() != null) {
                         if (response.body()!!.success && response.body()!!.statusCode == 200) {
 
-                            val accessToken = response.body()!!.accessToken
+                            val accessToken = response.body()!!.token
 
                             val sharedPreferences = getSharedPreferences("AppPrefs", Context.MODE_PRIVATE)
                             sharedPreferences.edit()
                                 .putString("ACCESS_TOKEN", accessToken)
                                 .apply()
 
-                            val intent = Intent(this@LoginActivity, HomeActivity::class.java)
+                            val intent = Intent(this@LoginActivity, StartedActivity::class.java)
                             startActivity(intent)
                             finish()
 
@@ -100,6 +93,4 @@ class LoginActivity : AppCompatActivity() {
             })
         }
     }
-
-
-        }
+}
