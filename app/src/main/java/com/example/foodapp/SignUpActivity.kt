@@ -56,14 +56,14 @@ class SignUpActivity : AppCompatActivity() {
                     if (response.isSuccessful && response.body() != null) {
                         if (response.body()!!.success && response.body()!!.statusCode == 200) {
 
-                            val accessToken = response.body()!!.accessToken
+                            val accessToken = response.body()!!.token
 
                             val sharedPreferences = getSharedPreferences("AppPrefs", Context.MODE_PRIVATE)
                             sharedPreferences.edit()
                                 .putString("ACCESS_TOKEN", accessToken)
                                 .apply()
 
-                            val intent = Intent(this@SignUpActivity, HomeActivity::class.java)
+                            val intent = Intent(this@SignUpActivity, StartedActivity::class.java)
                             startActivity(intent)
                             finish()
 
