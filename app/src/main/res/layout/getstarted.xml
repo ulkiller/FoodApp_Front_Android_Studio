@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/mainOrange">
+
+    <ImageView
+        android:id="@+id/startedPng"
+        android:layout_width="350dp"
+        android:layout_height="350dp"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="50dp"
+        android:layout_marginEnd="24dp"
+        android:src="@drawable/started" />
+
+    <TextView
+        android:id="@+id/get"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignBottom="@id/startedPng"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="-44dp"
+        android:fontFamily="sans-serif-medium"
+        android:text="Enjoy"
+        android:textColor="@color/white"
+        android:textSize="40sp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignBottom="@id/get"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="-53dp"
+        android:fontFamily="sans-serif-medium"
+        android:text="Your food"
+        android:textColor="@color/white"
+        android:textSize="40sp"/>
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/getStarted"
+        style="@android:style/Widget.Button"
+        android:layout_width="200dp"
+        android:layout_height="50dp"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginEnd="111dp"
+        android:layout_marginBottom="93dp"
+        android:background="@drawable/button_start"
+        android:text="Get Started"
+        android:textColor="@color/mainOrange"
+        android:textSize="25sp"
+        android:textStyle="bold" />
+
+
+</RelativeLayout>
