@@ -36,6 +36,8 @@
         <activity android:name=".SignUpActivity" />
         <activity android:name=".StartedActivity" />
         <activity android:name=".DashboardActivity" />
+        <activity android:name=".ProductDetailActivity" />
+        <activity android:name=".CartActivity" />
     </application>
 
 </manifest>

@@ -1,0 +1,23 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/rounded_background"
+    android:layout_marginRight="55dp">
+
+    <ImageView
+        android:id="@+id/ivaddProduct"
+        android:layout_width="80dp"
+        android:layout_height="60dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/cheese"
+        android:background="@drawable/promotion_image"
+        android:clipToOutline="true"/>
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="20dp"
+        android:src="@drawable/add"
+        android:layout_gravity="right"/>
+</LinearLayout>

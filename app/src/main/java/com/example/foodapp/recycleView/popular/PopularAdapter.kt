@@ -1,12 +1,14 @@
 package com.example.foodapp.recycleView.popular
 
 import android.content.Context
+import android.content.Intent
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
 import android.widget.ImageView
 import android.widget.TextView
 import androidx.recyclerview.widget.RecyclerView
+import com.example.foodapp.ProductDetailActivity
 import com.example.foodapp.R
 
 class PopularAdapter(
@@ -30,6 +32,15 @@ class PopularAdapter(
         holder.tvProductName.text = product.productName
         holder.tvPrice.text = "$${product.price}"
         holder.ivProductImage.setImageResource(product.imageResId)
+
+        holder.itemView.setOnClickListener {
+            val intent = Intent(context, ProductDetailActivity::class.java).apply {
+                putExtra("productName", product.productName)
+                putExtra("productPrice", product.price)
+                putExtra("productImage", product.imageResId)
+            }
+            context.startActivity(intent)
+        }
     }
 
     override fun getItemCount(): Int = products.size

@@ -88,7 +88,7 @@ class LoginActivity : AppCompatActivity() {
                         "An error occurred: ${t.message ?: "Unable to connect to the server."}",
                         Toast.LENGTH_LONG
                     ).show()
-                    Log.e(SignUpActivity::class.java.simpleName, "Error occurred", t)
+                    Log.e(LoginActivity::class.java.simpleName, "Error occurred", t)
                 }
             })
         }
